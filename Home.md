@@ -1,6 +1,20 @@
+## Motivation
+
+There are 70+ teams that translate Raspberry Pi Foundation content into different languages. On the other hand there are only 2 people at the Foundation that can publish those translations. 
+
+This naturally introduces a bottleneck so the idea of this project is to remove as much manual steps as possible from the publishers' plate and/or provide ability for the teams to do publishing themselves.
+
+This document contains description of the steps needed for publishing of translations: https://docs.google.com/document/d/16No4caxjZZZgft0qijyEibcL_aJpbszRyfIDAUUoMjs/edit
+
+This document lists the current issues that should be addressed: https://docs.google.com/document/d/1d2IwEqW3fItiOwvfzyy8FEhLamZjSZBbHuquZxyKS60/edit
+
+The issues were transformed to Jira items: https://raspberrypitranslation.atlassian.net/jira/software/projects/PUB/boards/19
+
 ## Developer guide
 
 ### Source code organization
+
+This repository contains source code that was originally published at https://github.com/raspberrypilearning/nttt. Hopefully once we are done with the improvements the code will be ported back into the "parent" repo.
 
 The repo has 3 main branches:
 
@@ -14,4 +28,4 @@ The repo has 3 main branches:
 
 - Pick an issue here: https://raspberrypitranslation.atlassian.net/jira/software/projects/PUB/boards/19
 - Create a separate feature branch and implement your changes there
-- Create pull request of the feature branch to *improvements* and have someone from the team review and merge it. Remove the feature branch that is no longer needed
+- Create pull request from the feature branch to *improvements* and ask someone from the team to review and to merge it. Remove the feature branch that is no longer needed
