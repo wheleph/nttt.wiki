@@ -27,5 +27,5 @@ The repo has 3 main branches:
 ### Working on issues
 
 - Pick an issue here: https://raspberrypitranslation.atlassian.net/jira/software/projects/PUB/boards/19
-- Create a separate feature branch and implement your changes there
+- Create a separate feature branch and implement your changes there, including unit tests
 - Create pull request from the feature branch to *improvements* and ask someone from the team to review and to merge it. Remove the feature branch that is no longer needed
