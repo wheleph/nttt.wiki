@@ -29,3 +29,7 @@ The repo has 3 main branches:
 - Pick an issue here: https://raspberrypitranslation.atlassian.net/jira/software/projects/PUB/boards/19
 - Create a separate feature branch and implement your changes there, including unit tests
 - Create pull request from the feature branch to *improvements* and ask someone from the team to review and to merge it. Remove the feature branch that is no longer needed
+
+### Running the unit tests
+
+In the root of the repository, run the following command: `python -m unittest discover -s unit_test/ -v` (Replace python with python3, if necessary.)
