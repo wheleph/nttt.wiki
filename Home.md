@@ -3,17 +3,20 @@ There are currently 70+ teams that translate Raspberry Pi Foundation content int
 
 This naturally introduces a bottleneck in the entire process. That's why the idea of this project is to remove as much manual steps as possible from the publishers' *plate* and/or provide ability for the teams to do publishing themselves.
 
+<!-- To be removed -->
 [This document](https://docs.google.com/document/d/16No4caxjZZZgft0qijyEibcL_aJpbszRyfIDAUUoMjs/edit) contains description of the steps needed for publishing of translations.
 
+<!-- To be removed -->
 [This document](https://docs.google.com/document/d/1d2IwEqW3fItiOwvfzyy8FEhLamZjSZBbHuquZxyKS60/edit) lists the current issues that should be addressed.
 
+<!-- To be removed -->
 The issues were transformed to Jira items which can be found [here](https://raspberrypitranslation.atlassian.net/jira/software/projects/PUB/boards/19).
 
 # Wiki Index
 
-1. [Publishing Q&A](Publishing-Q&A.md)
-2. [Miscellaneous Issue](Miscellaneous-issues.md)
-3. [Publishing Workflow](Publishing-workflow.md)
+1. [Publishing Q&A](Publishing-Q&A)
+2. [Miscellaneous Issue](Miscellaneous-issues)
+3. [Publishing Workflow](Publishing-workflow)
 
 # Developer Guide
 
