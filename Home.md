@@ -9,7 +9,7 @@ This naturally introduces a bottleneck in the entire process. That's why the ide
 <!-- To be removed -->
 [This document](https://docs.google.com/document/d/1d2IwEqW3fItiOwvfzyy8FEhLamZjSZBbHuquZxyKS60/edit) lists the current issues that should be addressed.
 
-The issues were transformed to GitHub issues which can be found [here](https://github.com/wheleph/nttt/issues).
+The issues were transformed to GitHub issues which can be found [here](https://github.com/wheleph/nttt/issues). Issue tracking can be found on the following [board](https://github.com/wheleph/nttt/projects/1).
 
 # Wiki Index
 
