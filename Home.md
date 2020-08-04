@@ -9,9 +9,15 @@ This naturally introduces a bottleneck in the entire process. That's why the ide
 
 The issues were transformed to Jira items which can be found [here](https://raspberrypitranslation.atlassian.net/jira/software/projects/PUB/boards/19).
 
-# Developer guide
+# Wiki Index
 
-## Source code organization
+1. [Publishing Q&A](Publishing-Q&A.md)
+2. [Miscellaneous Issue](Miscellaneous-issues.md)
+3. [Publishing Workflow](Publishing-workflow.md)
+
+# Developer Guide
+
+## Source Code Organization
 This repository contains source code that was originally published at in [this repository](https://github.com/raspberrypilearning/nttt). Hopefully once we are done with the improvements the code will be ported back into the "parent" repo.
 
 The repo has 3 main branches:
@@ -22,12 +28,12 @@ The repo has 3 main branches:
 
 - **improvements** -> This is the branch we’re going to implement our changes in. After those are implemented and tested we will merge it to the *stable* branch.
 
-## Working on issues
+## Working on Issues
 
 - Pick an issue from the repo's [board](https://github.com/wheleph/nttt/projects/1).
 - Create a separate feature branch and implement your changes there, including unit tests.
 - Create pull request (PR) from the feature branch to *improvements* and ask someone from the team to review and to merge it. Remove the feature branch that is no longer needed once the proposed changes have been merged.
 
-## Running the unit tests
+## Running the Unit Tests
 
 In the root of the repository, run the following command: `python -m unittest discover -s unit_test/ -v` (Replace `python` with `python3`, if necessary.)
