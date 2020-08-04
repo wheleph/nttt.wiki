@@ -9,13 +9,12 @@ This naturally introduces a bottleneck in the entire process. That's why the ide
 <!-- To be removed -->
 [This document](https://docs.google.com/document/d/1d2IwEqW3fItiOwvfzyy8FEhLamZjSZBbHuquZxyKS60/edit) lists the current issues that should be addressed.
 
-<!-- To be removed -->
-The issues were transformed to Jira items which can be found [here](https://raspberrypitranslation.atlassian.net/jira/software/projects/PUB/boards/19).
+The issues were transformed to GitHub issues which can be found [here](https://github.com/wheleph/nttt/issues).
 
 # Wiki Index
 
 1. [Publishing Q&A](Publishing-Q&A)
-2. [Miscellaneous Issue](Miscellaneous-issues)
+2. [Miscellaneous Issues](Miscellaneous-issues)
 3. [Publishing Workflow](Publishing-workflow)
 
 # Developer Guide
@@ -39,4 +38,4 @@ The repo has 3 main branches:
 
 ## Running the Unit Tests
 
-In the root of the repository, run the following command: `python -m unittest discover -s unit_test/ -v` (Replace `python` with `python3`, if necessary.)
+In the root of the repository, run the following command: `python -m unittest discover -s unit_test/ -v` (replace `python` with `python3`, if necessary). This works on Windows, Linux and macOS.
