@@ -17,6 +17,6 @@ In an effort to test things as thoroughly as possible we may select random proje
 ## Multi-platform Support
 The world of computer operating systems is an ever changing one. Nonetheless, we can agree that Windows, MacOS and Linux all have a non-negligible user base. That's why we need to make our tools cross-platform so that translators can use them no matter what the run on their machines.
 
-The easiest way to achieve this is coding in a language that easily supports several platform. We mustn't forget the programming language to use must be able to handle international character sets (such as japanese katakana) as well as platform specific characteristics like end-of-line characters, which is being worked on [here](https://github.com/wheleph/nttt/issues/17).
+The easiest way to achieve this is coding in a language that easily supports several platform. We mustn't forget the programming language to use must be able to handle international character sets (such as Japanese katakana) as well as platform specific characteristics like end-of-line characters, which is being worked on [here](https://github.com/wheleph/nttt/issues/17).
 
 Given the above requisites we believe `Python` will have no trouble handling this jobs with features such as its universal end of line and it being an interpreted language.
