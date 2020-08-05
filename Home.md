@@ -16,7 +16,9 @@ The issues were transformed to GitHub issues which can be found [here](https://g
 
 # Wiki Index
 
+<!-- Note that as long as we introduce a number and a dot (.) the markdown parser will number entries correctly -->
+1. [Installation and Usage](Installation-and-usage)
 1. [Publishing Q&A](Publishing-Q&A)
-2. [Miscellaneous Issues](Miscellaneous-issues)
-3. [Publishing Workflow](Publishing-workflow)
-4. [Developing Workflow](Developing-workflow)
+1. [Miscellaneous Issues](Miscellaneous-issues)
+1. [Publishing Workflow](Publishing-workflow)
+1. [Developing Workflow](Developing-workflow)
