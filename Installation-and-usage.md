@@ -12,7 +12,9 @@ cd nttt
 pip3 install . --upgrade
 ```
 
-![install nttt](https://github.com/wheleph/nttt/blob/improvements/images/install_nttt.png)
+<p align="center">
+    <img src="https://github.com/wheleph/nttt/blob/improvements/images/install_nttt.png">
+</p>
 
 You can uninstall `nttt` using:
 
@@ -35,7 +37,9 @@ nttt
 
 NTTT will search for all relevant files and ask you to confirm before updating.
 
-![run nttt](https://github.com/wheleph/nttt/blob/improvements/images/run_nttt.png)
+<p align="center">
+    <img src="https://github.com/wheleph/nttt/blob/improvements/images/run_nttt.png">
+</p>
 
 
 ### Input and output directories
