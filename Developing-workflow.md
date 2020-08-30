@@ -21,3 +21,7 @@ Our repo has 3 main branches:
 
 ## Running the Unit Tests
 In the root of the repository, run the following command: `python -m unittest discover -s unit_test/ -v` (replace `python` with `python3`, if necessary). This works on Windows, Linux and macOS.
+
+## Release process
+
+![Release process](http://www.plantuml.com/plantuml/proxy?cache=no&src=hhttps://raw.githubusercontent.com/wheleph/nttt/setup_release_process/doc/release_process.plantuml)
