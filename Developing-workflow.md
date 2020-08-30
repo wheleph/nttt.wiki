@@ -24,4 +24,4 @@ In the root of the repository, run the following command: `python -m unittest di
 
 ## Release process
 
-![Release process](http://www.plantuml.com/plantuml/proxy?cache=no&src=hhttps://raw.githubusercontent.com/wheleph/nttt/setup_release_process/doc/release_process.plantuml)
+![Release process](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/wheleph/nttt/setup_release_process/doc/release_process.plantuml)
