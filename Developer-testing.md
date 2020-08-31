@@ -12,10 +12,28 @@ A single test case consists of one project and one language (into which the proj
 
 It may be wise to let NTTT write its output to an additional, initially empty, folder. This way, the output of NTTT can not only be compared to the expected output, but also to the original input, which may be useful when NTTT produces unexpected results.
 
+## Test projects
+### Boat race
+This is a Scratch project translated in many languages. GitHub links:
+* [master branch](https://github.com/raspberrypilearning/boat-race/tree/master)
+* [l10n_master branch](https://github.com/raspberrypilearning/boat-race/tree/l10n_master)
 
+### Rock, Paper, Scissors
+This is a Python project translated in many languages. GitHub links:
+* [master branch](https://github.com/raspberrypilearning/rock-paper-scissors/tree/master)
+* [l10n_master branch](https://github.com/raspberrypilearning/rock-paper-scissors/tree/l10n_master)
 
+### Guide to my country 1.0
+This is an HTML/CSS project translated in several languages. GitHub links:
+* [master branch](https://github.com/raspberrypilearning/cd-beginner-html-css-sushi/tree/master)
+* [l10n_master branch](https://github.com/raspberrypilearning/cd-beginner-html-css-sushi/tree/l10n_master)
 
+### Getting Started With Sonic Pi
+This is a Sonic Pi project translated in several languages. GitHub links:
+* [master branch](https://github.com/raspberrypilearning/getting-started-with-sonic-pi/tree/master)
+* [l10n_master branch](https://github.com/raspberrypilearning/getting-started-with-sonic-pi/tree/l10n_master)
 
-
-
-
+### Frustration
+This is a micro:bit project translated in several languages. GitHub links:
+* [master branch](https://github.com/raspberrypilearning/frustration/tree/master)
+* [l10n_master branch](https://github.com/raspberrypilearning/frustration/tree/l10n_master)
