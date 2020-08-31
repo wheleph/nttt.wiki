@@ -141,8 +141,8 @@ examples of usage:
 
   nttt -i path/to/project/de-DE -o ../output -e some/other/path/en -l hi-IN \
        -v "Volunteer Translator, Volunteer Reviewer, Volunteer Tester" -f 7
-	Use path/to/project/de-DE as input directory, ../output as output
-	directory, some/other/path/en as English directory, and hi-IN as
+    Use path/to/project/de-DE as input directory, ../output as output
+    directory, some/other/path/en as English directory, and hi-IN as
     language. Three volunteer names are added to the final step file:
     "Volunteer Translator", "Volunteer Reviewer" and "Volunteer Tester".
     File step_7.md will be used as final step file.
