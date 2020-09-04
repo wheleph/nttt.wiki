@@ -1,4 +1,4 @@
-# Developing Workflow
+# Development Workflow
 A project where more than one person takes up development needs a clear way of contributing. In an effort to make our development process as clear as possible we have prepared this small wiki entry.
 
 ## Source Code Organization
