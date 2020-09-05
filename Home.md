@@ -21,6 +21,6 @@ The issues were transformed to GitHub issues which can be found [here](https://g
 1. [Publishing Q&A](Publishing-Q&A)
 1. [Miscellaneous Issues](Miscellaneous-issues)
 1. [Publishing Workflow](Publishing-workflow)
-1. [Developing Workflow](Developing-workflow)
+1. [Development Workflow](Development-workflow)
 1. [Developer Testing](Developer-testing)
 1. [Customer Testing](Customer-testing)
