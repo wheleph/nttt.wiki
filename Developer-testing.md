@@ -37,3 +37,6 @@ This is a Sonic Pi project translated in several languages. GitHub links:
 This is a micro:bit project translated in several languages. GitHub links:
 * [master branch](https://github.com/raspberrypilearning/frustration/tree/master)
 * [l10n_master branch](https://github.com/raspberrypilearning/frustration/tree/l10n_master)
+
+## Test results
+The test results can be found in the following GitHub repository: [https://github.com/robertjank/nttt-test-results](https://github.com/robertjank/nttt-test-results)
