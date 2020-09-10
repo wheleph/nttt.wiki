@@ -24,3 +24,4 @@ The issues were transformed to GitHub issues which can be found [here](https://g
 1. [Development Workflow](Development-workflow)
 1. [Developer Testing](Developer-testing)
 1. [Customer Testing](Customer-testing)
+1. [Release Notes](Release-notes)
