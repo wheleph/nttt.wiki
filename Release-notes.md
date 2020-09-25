@@ -7,7 +7,8 @@ NTTT version 0.3.0 is an extension of version 0.1.0 (the version currently used 
   * `-l/--language`  -  Specifies the language of the content to be tidied up.
   * `-v/--volunteers`  - Specifies the list of volunteers involved in the translation.
   * `-f/--final`  -  Specifies the number of the final step file.
-  * `-d/--disable`  -  Specifies any features to be disabled. (In version 0.3.0, fix_md and fix_html.)
+  * `-D/--Disable`  -  Specifies any features to be disabled. (In version 0.3.0, fix_md and fix_html.)
+  * `-L/--Logging`  -  Specifies whether additional diagnostics information should be shown. (Possible values: on and off.)
 
   Note that all command line options are optional, proper defaults are provided.
 
