@@ -2,19 +2,19 @@
 ## Release 0.3.0
 NTTT version 0.3.0 is an extension of version 0.1.0 (the version currently used while publishing) and provides the following additional features:
 
-* Besides the existing -i/--input and -o/--output command line options, NTTT supports the following new command line options:
+* Besides the existing `-i/--input` and `-o/--output` command line options, NTTT supports the following new command line options:
   * `-e/--english`  -  Specifies the folder containing the English project files and subfolders, typically from the master branch.
   * `-l/--language`  -  Specifies the language of the content to be tidied up.
   * `-v/--volunteers`  - Specifies the list of volunteers involved in the translation.
   * `-f/--final`  -  Specifies the number of the final step file.
-  * `-D/--Disable`  -  Specifies any features to be disabled. (In version 0.3.0, fix_md and fix_html.)
-  * `-L/--Logging`  -  Specifies whether additional diagnostics information should be shown. (Possible values: on and off.)
+  * `-D/--Disable`  -  Specifies any features to be disabled. (In version 0.3.0, `fix_md` and `fix_html`.)
+  * `-L/--Logging`  -  Specifies whether additional diagnostics information should be shown. (Possible values: `on` and `off`.)
 
   Note that all command line options are optional, proper defaults are provided.
 
   Also note that the English folder must exist (similar to the input folder). Otherwise, NTTT will exit.
 
-* Missing subfolders are copied from the English folder to the output folder. In case the output folder is not the same as the input folder, besides the meta.yml and markdown files, other files and subfolders are copied from the input folder to the output folder.
+* Missing subfolders are copied from the English folder to the output folder. In case the output folder is not the same as the input folder, besides the `meta.yml` and `markdown` files, other files and subfolders are copied from the input folder to the output folder.
 
 * Except for tags `title`, `description` and `steps`, any translated text in `meta.yml` is replaced with the original English text.
 
