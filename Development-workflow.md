@@ -19,6 +19,22 @@ Our repo has 3 main branches:
 
 - Create pull request (PR) from the feature branch to `improvements` and ask someone from the team to review and to merge it. Remove the feature branch that is no longer needed once the proposed changes have been merged.
 
+## Supported Python version
+
+It's very important to ensure that Python versions used for development, CI builds and for running the tool by users are consistent.
+
+[ASDF VM](https://asdf-vm.com/#/) allows you to easily have multiple Python versions installed on your developer workstation. Moreover it's possible to set the required version in `.tool-versions` and it will be automatically used by asdf-vm's managed Python binaries.
+
+Some useful commands:
+
+```
+# Add Python plugin
+asdf plugin add python
+
+# Install a Python version
+asdf install python 3.7.10
+```
+
 ## Running the Unit Tests
 In the root of the repository, run the following command: `python -m unittest discover -s unit_test/ -v` (replace `python` with `python3`, if necessary). This works on Windows, Linux and macOS.
 
