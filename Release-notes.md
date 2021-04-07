@@ -1,5 +1,24 @@
 # Release Notes
+## Release 0.4.0
+### Release date: TBA
+NTTT version 0.4.0 is an extension of version 0.3.0 and provides the following additional features:
+
+* The volunteer acknowledgement is added to the final step file:
+  * The number of the final step file can be specified with the `-f/--final` option. If not specified, the step file with the highest number will be used.
+  * The names of the volunteers can be specified with the `-v/--volunteers` option. The list of names should be enclosed in double quotes (`"`) and the names in the list should be separated by commas (`,`).
+  * If no volunteer names are specified, then the volunteer acknowledgement will still be added to the final step file, but the volunteer names should be added manually afterwards.
+
+* The special formatting tags, like `{:target="_blank"}` and `{:class="block3control"}` are cleaned up:
+  * Unnecessary spaces within these tags are removed.
+  * Incorrect capitalisation of these tags is corrected.
+  * Incorrect quote characters inside these tags are changed to standard double quote (`"`) characters.
+
+* Incorrect dates in `meta.yml` are ignored (and replaced with the original date in the English `meta.yml`).
+
+***
+
 ## Release 0.3.0
+### Release date: 2020-10-21
 NTTT version 0.3.0 is an extension of version 0.1.0 (the version currently used while publishing) and provides the following additional features:
 
 * Besides the existing `-i/--input` and `-o/--output` command line options, NTTT supports the following new command line options:
