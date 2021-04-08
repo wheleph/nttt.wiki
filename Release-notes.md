@@ -13,6 +13,7 @@ NTTT version 0.4.0 is an extension of version 0.3.0 and provides the following a
   * Incorrect capitalisation of these tags is corrected.
   * Incorrect quote characters inside these tags are changed to standard double quote (`"`) characters.
 
+Bug fixes in this release:
 * Incorrect dates in `meta.yml` are ignored (and replaced with the original date in the English `meta.yml`).
 
 ***
