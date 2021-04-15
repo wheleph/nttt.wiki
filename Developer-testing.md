@@ -38,5 +38,20 @@ This is a micro:bit project translated in several languages. GitHub links:
 * [master branch](https://github.com/raspberrypilearning/frustration/tree/master)
 * [l10n_master branch](https://github.com/raspberrypilearning/frustration/tree/l10n_master)
 
+### A-mazing robot
+This is a Unity project containing fragments of C# code. GitHub links:
+* [master branch](https://github.com/raspberrypilearning/cd-beginner-unity-sushi/tree/master)
+* [l10n_master branch](https://github.com/raspberrypilearning/cd-beginner-unity-sushi/tree/l10n_master)
+
+### Techno-shirt
+This is an Arduino project containing fragments of C code. GitHub links:
+* [master branch](https://github.com/raspberrypilearning/cd-intermediate-wearables-sushi/tree/master)
+* [l10n_master branch](https://github.com/raspberrypilearning/cd-intermediate-wearables-sushi/tree/l10n_master)
+
+### Where is the Space Station
+This a Python project containing fragments of JSON data. GitHub links:
+* [master branch](https://github.com/raspberrypilearning/where-is-the-space-station/tree/master)
+* [l10n_master branch](https://github.com/raspberrypilearning/where-is-the-space-station/tree/l10n_master)
+
 ## Test results
-The test results can be found in the following GitHub repository: [https://github.com/robertjank/nttt-test-results](https://github.com/robertjank/nttt-test-results)
+The test results can be found in the following (private) GitHub repository: [https://github.com/robertjank/nttt-test-results](https://github.com/robertjank/nttt-test-results)
