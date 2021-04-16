@@ -53,5 +53,15 @@ This a Python project containing fragments of JSON data. GitHub links:
 * [master branch](https://github.com/raspberrypilearning/where-is-the-space-station/tree/master)
 * [l10n_master branch](https://github.com/raspberrypilearning/where-is-the-space-station/tree/l10n_master)
 
+### Build a LAMP Web Server with WordPress
+This is a bash (Linux shell) project translated in many languages. GitHub links:
+* [master branch](https://github.com/raspberrypilearning/lamp-web-server-with-wordpress/tree/master)
+* [l10n_master branch](https://github.com/raspberrypilearning/lamp-web-server-with-wordpress/tree/l10n_master)
+
+### Zombie apocalypse survival map
+This is a HTML/CSS with JavaScript project translated in many languages. GitHub links:
+* [master branch](https://github.com/raspberrypilearning/zombie-apocalypse-map/tree/master)
+* [l10n_master branch](https://github.com/raspberrypilearning/zombie-apocalypse-map/tree/l10n_master)
+
 ## Test results
 The test results can be found in the following (private) GitHub repository: [https://github.com/robertjank/nttt-test-results](https://github.com/robertjank/nttt-test-results)
