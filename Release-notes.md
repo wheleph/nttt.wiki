@@ -1,8 +1,12 @@
 # Release Notes
 ## Release 0.4.0
 ### Release date: TBA
-NTTT version 0.4.0 is an extension of version 0.3.0 and provides the following additional features:
+NTTT version 0.4.0 is an extension of version 0.3.0 and contains the following changes.
 
+Requirements:
+* This version requires having **Python 3.7 or newer**. Please ensure that you have proper version of python installed by issuing `python --version` on command line and upgrading if necessary.
+
+Additional features:
 * The volunteer acknowledgement is added to the final step file:
   * The number of the final step file can be specified with the `-f/--final` option. If not specified, the step file with the highest number will be used.
   * The names of the volunteers can be specified with the `-v/--volunteers` option. The list of names should be enclosed in double quotes (`"`) and the names in the list should be separated by commas (`,`).
