@@ -20,7 +20,7 @@ Additional features:
   * Incorrect quote characters inside these tags are changed to standard double quote (`"`) characters.
 
 Bug fixes in this release:
-* Incorrect dates in `meta.yml` are ignored (and replaced with the original date from the English `meta.yml`).
+* Invalid dates in `meta.yml` are ignored (and replaced with the original date from the English `meta.yml`).
 
 ***
 
