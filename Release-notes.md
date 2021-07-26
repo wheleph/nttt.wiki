@@ -1,4 +1,13 @@
 # Release Notes
+## Release 0.4.1
+### Release date: 2021-07-25
+NTTT version 0.4.0 is an extension of version 0.4.1 and contains the following changes.
+
+Additional features:
+* Recognizing and fixing an additional type of double quotes (`“`) in formatting tags like `{:class=“block3control"}`.
+
+***
+
 ## Release 0.4.0
 ### Release date: 2021-07-10
 NTTT version 0.4.0 is an extension of version 0.3.0 and contains the following changes.
