@@ -24,7 +24,7 @@ Additional features:
   * If no volunteer acknowledgement should be added, use the `-f/--final` option with `0` as value.
 
 * The special formatting tags, like `{:target="_blank"}` and `{:class="block3control"}` are cleaned up:
-  * Unnecessary spaces within these tags are removed.
+  * Unnecessary spaces in before and inside these tags are removed.
   * Incorrect capitalisation of these tags is corrected.
   * Incorrect quote characters inside these tags are changed to standard double quote (`"`) characters.
 
