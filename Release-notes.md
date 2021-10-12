@@ -1,7 +1,17 @@
 # Release Notes
+## Release 0.4.2
+### Release date: TBA
+NTTT version 0.4.2 is an extension of version 0.4.1 and contains the following changes.
+
+Additional features:
+* An extra blank line is added before the `***` that starts the volunteer acknowledgement.
+* The volunteer names in the volunteer acknowledgement are no longer separated by blank lines.
+
+***
+
 ## Release 0.4.1
 ### Release date: 2021-07-25
-NTTT version 0.4.0 is an extension of version 0.4.1 and contains the following changes.
+NTTT version 0.4.1 is an extension of version 0.4.0 and contains the following changes.
 
 Additional features:
 * Recognizing and fixing an additional type of double quotes (`“`) in formatting tags like `{:class=“block3control"}`.
