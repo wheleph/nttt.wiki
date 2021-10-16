@@ -1,6 +1,6 @@
 # Release Notes
 ## Release 0.4.2
-### Release date: TBA
+### Release date: 2021-10-16
 NTTT version 0.4.2 is an extension of version 0.4.1 and contains the following changes.
 
 Additional features:
