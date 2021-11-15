@@ -63,5 +63,10 @@ This is a HTML/CSS with JavaScript project translated in many languages. GitHub 
 * [master branch](https://github.com/raspberrypilearning/zombie-apocalypse-map/tree/master)
 * [l10n_master branch](https://github.com/raspberrypilearning/zombie-apocalypse-map/tree/l10n_master)
 
+### Catch the bus
+This a Scratch project containing markdown files in a subfolder (a quiz). GitHub links:
+* [master branch](https://github.com/raspberrypilearning/catch-the-bus/tree/master)
+* [l10n_master branch](https://github.com/raspberrypilearning/catch-the-bus/tree/l10n_master)
+
 ## Test results
-The test results can be found in the following (private) GitHub repository: [https://github.com/robertjank/nttt-test-results](https://github.com/robertjank/nttt-test-results)
+The test results can be found in the following (private) GitHub repository: [https://github.com/robertjank/nttt-test-results](https://github.com/robertjank/nttt-test-results). This repository also contains script `run-tests.py`, which can be used to regenerate the test results for an updated version of NTTT, and can simply be started with `python run-tests.py`.
