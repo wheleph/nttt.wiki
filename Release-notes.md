@@ -1,4 +1,23 @@
 # Release Notes
+
+## Release 0.5.0
+### Release date: 2021-12-23
+
+NTTT version 0.5.0 contains the following changes:
+- Fixes "---" tags (https://github.com/wheleph/nttt/issues/9)
+  - Fixes the following common issues: 
+    - Missing a single dash: "-- x --"
+    - Missing spaces: "---x---"
+    - Ensures that each such tag is on a separate line
+  - If the number of "---" tags in the translated file is the same as in the original, then the tool reverts any translated tag names. Otherwise, this kind of fix is automatically ignored
+- Ensures proper formatting of the title tag (https://github.com/wheleph/nttt/issues/13)
+
+These features may sometimes lead to unintended results when the correctly translated text gets "fixed" and becomes incorrect. It's advised to check the processed files against the original using visual diff tools like [Meld](https://meldmerge.org/) or [WinMerge](https://winmerge.org/) and manually revert unintended changes.
+
+If you want to completely disable these kinds of automated fixes you can do so via the `-D` switch:
+- `-D fix_sections` to disable them completely
+- `-D revert_section_translation` only to disable reverting of translated tags
+
 ## Release 0.4.2
 ### Release date: 2021-10-16
 NTTT version 0.4.2 is an extension of version 0.4.1 and contains the following changes.
