@@ -18,6 +18,8 @@ If you want to completely disable these kinds of automated fixes you can do so v
 - `-D fix_sections` to disable them completely
 - `-D revert_section_translation` only to disable reverting of translated tags
 
+***
+
 ## Release 0.4.2
 ### Release date: 2021-10-16
 NTTT version 0.4.2 is an extension of version 0.4.1 and contains the following changes.
