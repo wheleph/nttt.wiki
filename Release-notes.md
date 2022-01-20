@@ -1,5 +1,15 @@
 # Release Notes
 
+## Release 0.5.1
+### Release date: 2022-01-2x
+
+NTTT version 0.5.1 contains the following changes:
+- NTTT can now run without prompt (i.e. no question whether to continue or not) by using the `-Y on/--Yes on` option. The default is `-Y off/--Yes off`.
+- Removes unwanted spaces in section tags like `--- / hint ---` (which becomes `--- /hint ---`).
+- Recognizes and fixes additional types of double quotes (`«` and `»`) in formatting tags like `{:class=«block3control»}`.
+
+***
+
 ## Release 0.5.0
 ### Release date: 2021-12-23
 
