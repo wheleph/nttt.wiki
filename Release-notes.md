@@ -1,7 +1,7 @@
 # Release Notes
 
 ## Release 0.5.1
-### Release date: 2022-01-2x
+### Release date: 2022-01-21
 
 NTTT version 0.5.1 contains the following changes:
 - NTTT can now run without prompt (i.e. no question whether to continue or not) by using the `-Y on/--Yes on` option. The default is `-Y off/--Yes off`.
